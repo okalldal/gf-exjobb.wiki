@@ -4,6 +4,7 @@
 This week we will focus on analysing the current model and continuing working on calculating probabilities from GF trees. 
 
 ### Todo
+- [x] Update the journal online
 - [ ] Generate a sequence of head-child pair from GF tree
 - [ ] Extend the model to use the grand parent
 - [ ] Do a write-up of the current statistical model
