@@ -9,6 +9,8 @@ This week we will focus on analysing the current model and continuing working on
 - [ ] Extend the model to use the grand parent
 - [ ] Do a write-up of the current statistical model
 - [ ] Run some experiments using the current model
+    * [ ] Investigate KL-divergencies
+    * [ ] Estimate tree-probs on a few example sentences
 
 ### Points from the meeting
 - We will use a more updated snapshot of the ud2gf repository
