@@ -1,17 +1,31 @@
 # Journal
 
+## Week 6
+
+### Todo
+- [ ] Do a write-up of the current statistical model
+- [ ] Add resources to the bibliography
+
 ## Week 5
 This week we will focus on analysing the current model and continuing working on calculating probabilities from GF trees. 
 
+- [ ] Add some resources to the bibliography
+
+We were looking at the problem with evaluating our model, we found that wordnet has a list of example sentences for some synsets. We can use this sentences to evaluate that our bigram model chooses the right synset. 
+
+We have also been working on the mathematical model we are using. We wanted to give our statistical model a more rigorous treatment. There is some difficulties translating what we are using the EM algorithm for into the common mathematical language. 
+
+We have also tried out a trigram model but found that the parameter space grew so much that it was unfeasible to run any experiments now.
+
 ### Todo
 - [x] Update the journal online
-- [ ] Add some resources to the bibliography
-- [ ] Generate a sequence of head-child pair from GF tree
-- [ ] Extend the model to use the grand parent
+- [ ] Add resources to the bibliography
+- [x] Generate a sequence of head-child pair from GF tree
+- [x] Extend the model to use the grand parent
 - [ ] Do a write-up of the current statistical model
-- [ ] Run some experiments using the current model
-    * [ ] Investigate KL-divergencies
-    * [ ] Estimate tree-probs on a few example sentences
+- [x] Run some experiments using the current model
+    * [x] Find a data set for evaluation
+    * [x] Estimate tree-probs on a few example sentences
 
 ### Points from the meeting
 - We will use a more updated snapshot of the ud2gf repository
