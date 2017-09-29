@@ -9,8 +9,6 @@
 ## Week 5
 This week we will focus on analysing the current model and continuing working on calculating probabilities from GF trees. 
 
-- [ ] Add some resources to the bibliography
-
 We were looking at the problem with evaluating our model, we found that wordnet has a list of example sentences for some synsets. We can use this sentences to evaluate that our bigram model chooses the right synset. 
 
 We have also been working on the mathematical model we are using. We wanted to give our statistical model a more rigorous treatment. There is some difficulties translating what we are using the EM algorithm for into the common mathematical language. 
