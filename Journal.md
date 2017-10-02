@@ -5,6 +5,27 @@
 ### Todo
 - [ ] Do a write-up of the current statistical model
 - [ ] Add resources to the bibliography
+- [ ] Send specification of the information we need from UD-trees to Prasanth
+- [ ] Send wordnet sentences to prasanth
+- [ ] Group sentences according to lemma and run evaluation
+- [ ] Generate GF trees from the GF treebank
+
+### Meeting
+- We will continue work with the evaluation methods.
+- The wordnet example-sentences:
+    + Let Prasanth re-parse the sentences since spacy can be unreliable.
+    + Group the sentences from wordnet together.
+- GF gold-standard trees:
+    + Generate variations at leaves and see how our model handles it.
+- Assume independence when dealing with grand-parents.
+- We need to address the problem with the parameter space increasing.
+    + Dimension reduction
+- We talked about how the model worked.
+- We may continue with variational inference in the future.
+- Prasanth will help us with pre-processing some UD-trees.
+
+
+
 
 ## Week 5
 This week we will focus on analysing the current model and continuing working on calculating probabilities from GF trees. 
@@ -21,6 +42,7 @@ We have also tried out a trigram model but found that the parameter space grew s
 - [x] Generate a sequence of head-child pair from GF tree
 - [x] Extend the model to use the grand parent
 - [ ] Do a write-up of the current statistical model
+- [x] Proof-of-concept variational inference
 - [x] Run some experiments using the current model
     * [x] Find a data set for evaluation
     * [x] Estimate tree-probs on a few example sentences
