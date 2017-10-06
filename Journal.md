@@ -7,7 +7,11 @@
 - [x] Add resources to the bibliography
 - [x] Send specification of the information we need from UD-trees to Prasanth
 - [x] Send wordnet sentences to prasanth
-- [ ] Group sentences according to lemma and run evaluation
+- [x] Evaluation methods
+    * [x] Group sentences according to lemma
+    * [x] Use the trainomatic data for evaluation
+- [x] Investigate how we can reduce the number of parameters
+    * [x] Look for clusters of abstract functions
 - [x] Generate GF trees from the GF treebank
 
 ### Meeting
