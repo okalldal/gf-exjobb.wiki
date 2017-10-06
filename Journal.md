@@ -3,12 +3,12 @@
 ## Week 6
 
 ### Todo
-- [ ] Do a write-up of the current statistical model
-- [ ] Add resources to the bibliography
-- [ ] Send specification of the information we need from UD-trees to Prasanth
-- [ ] Send wordnet sentences to prasanth
+- [x] Do a write-up of the current statistical model
+- [x] Add resources to the bibliography
+- [x] Send specification of the information we need from UD-trees to Prasanth
+- [x] Send wordnet sentences to prasanth
 - [ ] Group sentences according to lemma and run evaluation
-- [ ] Generate GF trees from the GF treebank
+- [x] Generate GF trees from the GF treebank
 
 ### Meeting
 - We will continue work with the evaluation methods.
