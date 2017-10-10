@@ -1,6 +1,6 @@
 # Bibliography
 
-## Expectation Maximisation
+## Expectation Maximization
 - Slides explaining Expectation maximization with multinomials as an example [Link](http://cs.brown.edu/courses/csci1950-f/fall2009/docs/lecture_11-12.pdf)
 - Paper about how the EM-algorithm connects to the variational inference [Link](http://www.ssp.ece.upatras.gr/galatsanos/PAPERS/IPL_papers/sp_tutorial_2nd_revision.pdf)
 
@@ -10,7 +10,8 @@
 - Original PhD-thesis presenting the variational inference method [Link](https://www.cse.buffalo.edu//faculty/mbeal/papers/beal03.pdf)
 
 ## Misc
-- Trainomatic
+- Uses BableNet to generate a training/evaluation set for word sense disambiguation [Website](http://trainomatic.org) [Article](http://trainomatic.org/data/EMNLP_2017_PasiniNavigli.pdf)
+- A project which uses a LSTM network to learn a vector-context for words in a sentence. Probably can be modified to train on UD-tagged data? [Article](http://www.aclweb.org/anthology/K16-1006) [Github](https://github.com/orenmel/context2vec)
 
 ## Unix tips and tricks
 
