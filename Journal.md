@@ -13,7 +13,9 @@
     * [ ] Parse the data from [CoNLL 2017 shared task](https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-1989).
     * [ ] Generate counts.
     * [ ] Transfer the counts to a format that can be used by the EM algorithm.
-
+- [ ] Evaluation
+    * [ ] Rewrite, remove fluff. 
+    * [ ] Rerun experiments with more estimated parameters.
 
 ### Points from the meeting
 - We shouldn't focus on the GF-dictionary's shortcomings, instead we should focus on moving to wordnet. This is the biggest challenge for the close future. 
