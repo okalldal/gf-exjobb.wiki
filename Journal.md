@@ -7,8 +7,8 @@
     * [x] Read in the wordnet data and generate wordnet <-> lemma files for the different languages
     * [x] Investigate how we have to change our algorithm to take P( lemma | wordnet_id ) into account.
     * [ ] Rewrite the EM algo (tensorflow?)
-    * [ ] Where to save the probabilities?
     * [ ] Skriv om _tree_probs.py_ to take wordnet probabilities
+- [ ] Database for parameters?
 - [ ] Parse data
     * [x] Parse the data from [CoNLL 2017 shared task](https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-1989).
     * [ ] Generate counts.
