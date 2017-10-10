@@ -1,6 +1,34 @@
 # Journal
 
+## Week 7
+
+### Todo
+- [ ] Investigate what has to be changed in order to change from the GF dict to Wordnet.
+    * [ ] Read in the wordnet data and generate wordnet <-> lemma files for the different languages
+    * [ ] Investigate how we have to change our algorithm to take P( lemma | wordnet_id ) into account.
+    * [ ] Rewrite the EM algo (tensorflow?)
+    * [ ] Where to save the probabilities?
+    * [ ] Skriv om _tree_probs.py_ to take wordnet probabilities
+- [ ] Parse data
+    * [ ] Parse the data from [CoNLL 2017 shared task](https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-1989).
+    * [ ] Generate counts.
+    * [ ] Transfer the counts to a format that can be used by the EM algorithm.
+
+
+### Points from the meeting
+- We shouldn't focus on the GF-dictionary's shortcomings, instead we should focus on moving to wordnet. This is the biggest challenge for the close future. 
+- When it comes to the shortcomings of _lookupMorpho_ we will wait for the ud2gf tool to be ready.
+- Think about the disambiguating the trees.
+    * Should we take childrens into account when counting inside the EM algorithm?
+- We need to parse more data. 
+    * Use unix sort and uniq to generate counts from parsed data.
+    * As a data source, see [CoNLL 2017 shared task](https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-1989).
+- For evaluation, check the trees from trainomatic. Gold trees and wordnet examples are also good sources but trainomatic is easier to test the word sense disambiguation.
+
 ## Week 6
+This week we have been writing a summary of the current statistical model. There is now a PDF with our assumptions and with a detailed description of our EM implementation.
+
+We have also been investigating different evaluation methods. For word sense disambiguation evaluation we have been trying to use the [trainomatic dataset](http://trainomatic.org/) to do evaluation. It shows promise but we still have parsed to little data to do any real experiments. The same is true for the wordnet example sentences.
 
 ### Todo
 - [x] Do a write-up of the current statistical model
@@ -14,7 +42,7 @@
     * [x] Look for clusters of abstract functions
 - [x] Generate GF trees from the GF treebank
 
-### Meeting
+### Points from the meeting
 - We will continue work with the evaluation methods.
 - The wordnet example-sentences:
     + Let Prasanth re-parse the sentences since spacy can be unreliable.
