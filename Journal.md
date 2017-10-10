@@ -5,7 +5,7 @@
 ### Todo
 - [ ] Investigate what has to be changed in order to change from the GF dict to Wordnet.
     * [x] Read in the wordnet data and generate wordnet <-> lemma files for the different languages
-    * [ ] Investigate how we have to change our algorithm to take P( lemma | wordnet_id ) into account.
+    * [x] Investigate how we have to change our algorithm to take P( lemma | wordnet_id ) into account.
     * [ ] Rewrite the EM algo (tensorflow?)
     * [ ] Where to save the probabilities?
     * [ ] Skriv om _tree_probs.py_ to take wordnet probabilities
