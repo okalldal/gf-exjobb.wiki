@@ -1,23 +1,23 @@
 # Bibliography
 
 ## Expectation Maximization
-- Slides explaining Expectation maximization with multinomials as an example [[PDF]](http://cs.brown.edu/courses/csci1950-f/fall2009/docs/lecture_11-12.pdf)
-- Paper about how the EM-algorithm connects to the variational inference [[PDF]](http://www.ssp.ece.upatras.gr/galatsanos/PAPERS/IPL_papers/sp_tutorial_2nd_revision.pdf)
+- Slides explaining Expectation maximization with multinomials as an example [PDF](http://cs.brown.edu/courses/csci1950-f/fall2009/docs/lecture_11-12.pdf)
+- Paper about how the EM-algorithm connects to the variational inference [PDF](http://www.ssp.ece.upatras.gr/galatsanos/PAPERS/IPL_papers/sp_tutorial_2nd_revision.pdf)
 
 ## Variational Inference
 
-- Slides gining an introduction to variational inference with multinomial mixed model as example [[PDF]](https://wiki.inf.ed.ac.uk/twiki/pub/MLforNLP/WebHome/bkj-VBwalkthrough.pdf)
-- Original PhD-thesis presenting the variational inference method [[PDF]](https://www.cse.buffalo.edu//faculty/mbeal/papers/beal03.pdf)
+- Slides gining an introduction to variational inference with multinomial mixed model as example [PDF](https://wiki.inf.ed.ac.uk/twiki/pub/MLforNLP/WebHome/bkj-VBwalkthrough.pdf)
+- Original PhD-thesis presenting the variational inference method [PDF](https://www.cse.buffalo.edu//faculty/mbeal/papers/beal03.pdf)
 
 ## Misc
 - Trainomatic    
 Uses BableNet to generate a training/evaluation set for word sense disambiguation  
-[Website](http://trainomatic.org) [[PDF]](http://trainomatic.org/data/EMNLP_2017_PasiniNavigli.pdf)
+[Website](http://trainomatic.org) [PDF](http://trainomatic.org/data/EMNLP_2017_PasiniNavigli.pdf)
 - Context2vec   
 A project which uses a LSTM network to learn a vector-context for words in a sentence. Probably can be modified to train on UD-tagged data? 
-[[PDF]](http://www.aclweb.org/anthology/K16-1006)  
-[[Github]](https://github.com/orenmel/context2vec)
+[PDF](http://www.aclweb.org/anthology/K16-1006)  
+[Github](https://github.com/orenmel/context2vec)
 
 ## Unix tips and tricks
 
-- sort and uniq to generate ngrams [[Link]](https://gist.github.com/fginter/2d4662faeef79acdb772)
+- sort and uniq to generate ngrams [link](https://gist.github.com/fginter/2d4662faeef79acdb772)
