@@ -8,3 +8,7 @@
 
 - Slides gining an introduction to variational inference with multinomial mixed model as example [Link](https://wiki.inf.ed.ac.uk/twiki/pub/MLforNLP/WebHome/bkj-VBwalkthrough.pdf)
 - Original PhD-thesis presenting the variational inference method [Link](https://www.cse.buffalo.edu//faculty/mbeal/papers/beal03.pdf)
+
+## Unix tips and tricks
+
+- sort and uniq to generate ngrams [link](https://gist.github.com/fginter/2d4662faeef79acdb772)
