@@ -10,7 +10,7 @@
     * [ ] Where to save the probabilities?
     * [ ] Skriv om _tree_probs.py_ to take wordnet probabilities
 - [ ] Parse data
-    * [ ] Parse the data from [CoNLL 2017 shared task](https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-1989).
+    * [x] Parse the data from [CoNLL 2017 shared task](https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-1989).
     * [ ] Generate counts.
     * [ ] Transfer the counts to a format that can be used by the EM algorithm.
 - [ ] Evaluation
