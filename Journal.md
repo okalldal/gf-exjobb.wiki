@@ -1,5 +1,21 @@
 # Journal
 
+## Week 8 
+
+### Points for the meeting
+
+- EM for wordnet
+    * Changes in the algorithm
+    * How should we go from wordnet to GF?
+- Evaluation
+    * Using the counts from Prasanth
+    * Evaluation using the whole tree
+    * How do we present results best?
+- Rapport
+    * What should go in the Rapport
+    * Should we schedule a meeting with Prasad?
+
+
 ## Week 7
 
 ### Todo
