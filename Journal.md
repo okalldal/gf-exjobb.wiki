@@ -11,6 +11,10 @@
     * Using the counts from Prasanth
     * Evaluation using the whole tree
     * How do we present results best?
+    * Filter away nummod and punct
+    * Remove POS punct, aux, num
+    * Isolate word classes
+    * It's prob throw away OOV, instead have a fallback
 - Rapport
     * What should go in the Rapport
     * Should we schedule a meeting with Prasad?
