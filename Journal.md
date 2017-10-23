@@ -1,4 +1,12 @@
 # Journal
+## Week 9
+### Todo
+-Finishing evaluation of the model
+    *Run reranking for test sentences in other languages than English
+    *For wordnet possibility dictionaries do synset disambiguation on trainomatic data
+-Writing the half time report
+###Points for the future from meeting
+-Prasanth will look at doing GF category inference in context during parsing, which will help when putting together wordnet and GF models
 
 ## Week 8 
 
