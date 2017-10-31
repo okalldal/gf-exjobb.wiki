@@ -1,4 +1,14 @@
 # Journal
+## Week 10
+### Todo
+
+- Quantitative tables:
+    + Unigram
+    + Unigram + deplabel
+    + Bigram
+    + Bigram + deplabel
+
+
 ## Week 9
 ### Todo
 - Finishing evaluation of the model
