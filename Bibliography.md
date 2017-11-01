@@ -20,7 +20,7 @@ Uses BableNet to generate a training/evaluation set for word sense disambiguatio
 [Website](http://trainomatic.org) [PDF](http://trainomatic.org/data/EMNLP_2017_PasiniNavigli.pdf)
 - Context2vec   
 A project which uses a LSTM network to learn a vector-context for words in a sentence. Probably can be modified to train on UD-tagged data? 
-[PDF](http://www.aclweb.org/anthology/K16-1006)  
+[PDF](http://www.aclweb.org/anthology/K16-1006)
 [Github](https://github.com/orenmel/context2vec)
 
 ## Unix tips and tricks
