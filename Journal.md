@@ -1,19 +1,32 @@
 # Journal
 ## Week 11
-This week we are working with more evaluation experiments. We want to compare the results with our model different 
+This week we are working with more evaluation experiments. We want to compare the results when we define our model on different contexts. 
 
 
 ### Todo
+- [ ] Run qualitative evaluation on Swedish sentences
+- [ ] Create evaluation tables for these models:
+    + [ ] Unigram
+    + [ ] Unigram + deplabel
+    + [x] Bigram
+    + [ ] Bigram + deplabel
+- [ ] Report
+    + [ ] Flesh out theory
+    + [ ] Add evaluation results
 
-- Quantitative tables:
-    + Unigram
-    + Unigram + deplabel
-    + Bigram
-    + Bigram + deplabel
 
 ## Week 10
+This week has been focused on getting some quantitative results about our algorithm and run tests to see how stable the model is across languages, that is: can we still disambiguate the trees for languages we haven't trained our model on?
+
+Some early results from the trainomatic and the wordnet examples:
 
 ![Results from trainomatic and wordnet examples](https://github.com/okalldal/gf-exjobb/blob/master/report/images/wod.png)
+
+### TODO
+    - [x] Run quantitative evaluation on the trainomatic dataset and wordnet examples
+    - [x] Make EM run for wordnet and generate .probs-files
+    - [x] Write about evaluation in the report
+    - [x] Write more examples in the report
 
 ## Week 9
 The evaluation takes longer than expected, but we manage to get some results. We have complied a list of example sentences in English which we use for qualitative evaluation. For English, our model performs better at most of these example sentences, but the ones it fails at is worth looking more into.
