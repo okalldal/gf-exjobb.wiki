@@ -22,11 +22,11 @@ Some early results from the trainomatic and the wordnet examples:
 
 ![Results from trainomatic and wordnet examples](https://github.com/okalldal/gf-exjobb/blob/master/report/images/wod.png)
 
-### TODO
-    - [x] Run quantitative evaluation on the trainomatic dataset and wordnet examples
-    - [x] Make EM run for wordnet and generate .probs-files
-    - [x] Write about evaluation in the report
-    - [x] Write more examples in the report
+### Todo
+- [x] Run quantitative evaluation on the trainomatic dataset and wordnet examples
+- [x] Make EM run for wordnet and generate .probs-files
+- [x] Write about evaluation in the report
+- [x] Write more examples in the report
 
 ## Week 9
 The evaluation takes longer than expected, but we manage to get some results. We have complied a list of example sentences in English which we use for qualitative evaluation. For English, our model performs better at most of these example sentences, but the ones it fails at is worth looking more into.
