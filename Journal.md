@@ -1,5 +1,8 @@
 # Journal
-## Week 10
+## Week 11
+This week we are working with more evaluation experiments. We want to compare the results with our model different 
+
+
 ### Todo
 
 - Quantitative tables:
@@ -8,8 +11,15 @@
     + Bigram
     + Bigram + deplabel
 
+## Week 10
+
+
 
 ## Week 9
+The evaluation takes longer than expected, but we manage to get some results. We have complied a list of example sentences in English which we use for qualitative evaluation. For English, our model performs better at most of these example sentences, but the ones it fails at is worth looking more into.
+
+
+
 ### Todo
 - Finishing evaluation of the model
     * Run reranking for test sentences in other languages than English
@@ -19,9 +29,9 @@
 - Prasanth will look at doing GF category inference in context during parsing, which will help when putting together wordnet and GF models
 
 ## Week 8 
+Prasanth has helped us with the autoparsed data and we are starting to train the model using the texts found online. There is some trouble with processing this large amount of data as our computers continue running out of memory. We solve this by moving some of the data processing from python into bash scripts.
 
 ### Points for the meeting
-
 - EM for wordnet
     * Changes in the algorithm
     * How should we go from wordnet to GF?
@@ -35,25 +45,26 @@
     * It's prob throw away OOV, instead have a fallback
 - Rapport
     * What should go in the Rapport
-    * Should we schedule a meeting with Prasad?
 
 
 ## Week 7
+We are continuing with the work to use wordnet as a dictionary. There is several problems that has to be considered. We also has to rewrite the EM algorithm to take into account that one wordnet synset can linearize into several lemmas, this is different from the GF dictionary where every abstract function only has one linearization.
+
 
 ### Todo
 - [ ] Investigate what has to be changed in order to change from the GF dict to Wordnet.
     * [x] Read in the wordnet data and generate wordnet <-> lemma files for the different languages
     * [x] Investigate how we have to change our algorithm to take P( lemma | wordnet_id ) into account.
-    * [ ] Rewrite the EM algo (tensorflow?)
-    * [ ] Skriv om _tree_probs.py_ to take wordnet probabilities
+    * [x] Rewrite the EM algo
+    * [x] Skriv om _tree_probs.py_ to take wordnet probabilities
 - [ ] Database for parameters?
-- [ ] Parse data
+- [x] Parse data
     * [x] Parse the data from [CoNLL 2017 shared task](https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-1989).
-    * [ ] Generate counts.
-    * [ ] Transfer the counts to a format that can be used by the EM algorithm.
-- [ ] Evaluation
-    * [ ] Rewrite, remove fluff. 
-    * [ ] Rerun experiments with more estimated parameters.
+    * [x] Generate counts.
+    * [x] Transfer the counts to a format that can be used by the EM algorithm.
+- [x] Evaluation
+    * [x] Rewrite, remove fluff. 
+    * [x] Rerun experiments with more estimated parameters.
 
 ### Points from the meeting
 - We shouldn't focus on the GF-dictionary's shortcomings, instead we should focus on moving to wordnet. This is the biggest challenge for the close future. 
