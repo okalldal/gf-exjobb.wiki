@@ -13,7 +13,7 @@ This week we are working with more evaluation experiments. We want to compare th
 
 ## Week 10
 
-
+![Results from trainomatic and wordnet examples](https://github.com/okalldal/gf-exjobb/blob/master/report/images/wod.png)
 
 ## Week 9
 The evaluation takes longer than expected, but we manage to get some results. We have complied a list of example sentences in English which we use for qualitative evaluation. For English, our model performs better at most of these example sentences, but the ones it fails at is worth looking more into.
