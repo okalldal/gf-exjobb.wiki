@@ -1,7 +1,22 @@
 # Week 12
-
+## Todo
 - [ ] Report
-    + [ ] Write about context free and how we break this (ancestor freeness, context freeness)
+    + [ ] Probabilistic parsing
+    + [ ] Dependency trees
+- [ ] Evaluation
+    + [ ] WN on server
+    + [ ] Deprel
+    + [ ] Sort using rerank
+- [ ] Meeting with Prasad
+    + [ ] Finish slides
+    + [ ] Print slides
+- [ ] Slides
+    + [ ] Introduction
+    + [ ] Tree probabilities
+    + [ ] Toy problem
+    + [ ] Algorithm
+    + [ ] Results
+
 
 # Week 11
 This week we are working with more evaluation experiments. We want to compare the results when we define our model on different contexts. 
