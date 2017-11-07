@@ -6,7 +6,7 @@
 - Explanation of using Naive Bayes model together with ML and EM [PDF](http://www.cs.columbia.edu/~mcollins/em.pdf)
 
 ## Ngrams
-- Kneser-Nay -- State of the art smoothing [wikipedia](https://en.wikipedia.org/wiki/Kneser%E2%80%93Ney_smoothing)
+- Kneser-Ney: State of the art smoothing [wikipedia](https://en.wikipedia.org/wiki/Kneser%E2%80%93Ney_smoothing)
 - Methods for smoothing [Website](https://beyondexpectations.quora.com/An-Intuitive-Explanation-of-Good-Turing-Smoothing)
 - Good-Turing Estimate [PFD](https://www.cs.cornell.edu/courses/cs6740/2010sp/guides/lec11.pdf)
 
