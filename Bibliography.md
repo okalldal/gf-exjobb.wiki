@@ -10,6 +10,7 @@
 - Kneser-Ney: State of the art smoothing [wikipedia](https://en.wikipedia.org/wiki/Kneser%E2%80%93Ney_smoothing)
 - Methods for smoothing [Website](https://beyondexpectations.quora.com/An-Intuitive-Explanation-of-Good-Turing-Smoothing)
 - Good-Turing Estimate [PFD](https://www.cs.cornell.edu/courses/cs6740/2010sp/guides/lec11.pdf)
+- OpenFST a framework for working with N-gram models [Website](http://www.openfst.org/twiki/bin/view/GRM/NGramQuickTour)
 
 # Variational Inference
 
