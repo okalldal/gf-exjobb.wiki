@@ -1,3 +1,8 @@
+# Week 12
+
+- [ ] Report
+    + [ ] Write about context free and how we break this (ancestor freeness, context freeness)
+
 # Week 11
 This week we are working with more evaluation experiments. We want to compare the results when we define our model on different contexts. 
 
