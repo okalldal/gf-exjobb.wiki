@@ -1,4 +1,6 @@
 # Bibliography
+## Tree probabilities
+- Tutorial about context free grammar [PDF](https://courses.cs.washington.edu/courses/cse590a/09wi/pcfg.pdf)
 
 ## Expectation Maximization
 - Slides explaining Expectation maximization with multinomials as an example [PDF](http://cs.brown.edu/courses/csci1950-f/fall2009/docs/lecture_11-12.pdf)
