@@ -11,11 +11,13 @@
     + [ ] Finish slides
     + [ ] Print slides
 - [ ] Slides
-    + [ ] Introduction
-    + [ ] Tree probabilities
-    + [ ] Toy problem
+    + [x] Introduction
+    + [x] Tree probabilities
+    + [x] Toy problem
     + [ ] Algorithm
+    + [ ] Wordnet
     + [ ] Results
+    + [ ] Outlook
 
 
 # Week 11
