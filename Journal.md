@@ -1,4 +1,6 @@
 # Week 12
+This week we are writing our results in the report and preparing two presentations.
+We will also run the evaluation scripts using the dependency relations.
 ## Todo
 - [ ] Report
     + [ ] Probabilistic parsing
@@ -8,16 +10,16 @@
     + [ ] Deprel
     + [ ] Sort using rerank
 - [ ] Meeting with Prasad
-    + [ ] Finish slides
+    + [x] Finish slides
     + [ ] Print slides
-- [ ] Slides
+- [x] Slides
     + [x] Introduction
     + [x] Tree probabilities
     + [x] Toy problem
-    + [ ] Algorithm
-    + [ ] Wordnet
-    + [ ] Results
-    + [ ] Outlook
+    + [x] Algorithm
+    + [x] Wordnet
+    + [x] Results
+    + [x] Outlook
 
 
 # Week 11
