@@ -7,8 +7,9 @@
 - Paper about how the EM-algorithm connects to the variational inference [PDF](http://www.ssp.ece.upatras.gr/galatsanos/PAPERS/IPL_papers/sp_tutorial_2nd_revision.pdf)
 - Explanation of using Naive Bayes model together with ML and EM [PDF](http://www.cs.columbia.edu/~mcollins/em.pdf)
 
-# Ngrams
+# N-grams
 - Kneser-Ney: State of the art smoothing [wikipedia](https://en.wikipedia.org/wiki/Kneser%E2%80%93Ney_smoothing)
+- Jurafsky and Martin: about N-grams, has a good overview and a section about Kneser-Ney [PDF](https://web.stanford.edu/~jurafsky/slp3/4.pdf)
 - Methods for smoothing [Website](https://beyondexpectations.quora.com/An-Intuitive-Explanation-of-Good-Turing-Smoothing)
 - Good-Turing Estimate [PFD](https://www.cs.cornell.edu/courses/cs6740/2010sp/guides/lec11.pdf)
 - OpenFST a framework for working with N-gram models [Website](http://www.openfst.org/twiki/bin/view/GRM/NGramQuickTour)
