@@ -1,3 +1,27 @@
+# Week 13
+This week we had a prestentation for the research group at Chalmers. They came with some good suggestions
+and we are moving forward with the project. Maximilian is focusing the rest of the week with getting the evaluation methods running smoothly and Oscar is investigating smoothing tools.
+
+## Bug 
+Our reranker fails on the sentence "football is hard to play" since it can't find the head in the expression:
+
+     SentAP (PositA hard_1_A) (EmbedVP (UseV play_1_V))
+
+This is due to SentAP has the following label in Lang.labels:
+
+     SentAP amod acl
+
+We should ask Prasanth if this is the right label information.
+
+## Todo
+- [ ] Run all evaluation scripts from one file
+     - [ ] Rewrite some evaluation to make it more flexible
+     - [ ] Investigate why we don't find the 'head' in some trees
+- [ ] Investigate smoothing tools
+     - [ ] Find a good tool for doing smoothing
+     - [ ] Recount our post-EM counts
+
+
 # Week 12
 This week we are writing our results in the report and preparing two presentations.
 We will also run the evaluation scripts using the dependency relations.
