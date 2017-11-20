@@ -19,6 +19,9 @@
 - Slides gining an introduction to variational inference with multinomial mixed model as example [PDF](https://wiki.inf.ed.ac.uk/twiki/pub/MLforNLP/WebHome/bkj-VBwalkthrough.pdf)
 - Original PhD-thesis presenting the variational inference method [PDF](https://www.cse.buffalo.edu//faculty/mbeal/papers/beal03.pdf)
 
+# Wordnet - similarity and information content
+Resnik similarity, a measure to determine semantic similarity between synsets by information content of least common subsumer. |PDF](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.41.6956&rep=rep1&type=pdf)
+
 # Misc
 - Trainomatic    
 Uses BableNet to generate a training/evaluation set for word sense disambiguation  
