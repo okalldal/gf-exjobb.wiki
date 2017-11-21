@@ -20,7 +20,7 @@
 - Original PhD-thesis presenting the variational inference method [PDF](https://www.cse.buffalo.edu//faculty/mbeal/papers/beal03.pdf)
 
 # Wordnet - similarity and information content
-Resnik similarity, a measure to determine semantic similarity between synsets by information content of least common subsumer. |PDF](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.41.6956&rep=rep1&type=pdf)
+Resnik similarity, a measure to determine semantic similarity between synsets by information content of least common subsumer. [PDF](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.41.6956&rep=rep1&type=pdf)
 
 # Misc
 - Trainomatic    
