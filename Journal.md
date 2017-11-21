@@ -1,6 +1,16 @@
+# Week 14
+
+## Todo
+
+
 # Week 13
 This week we had a prestentation for the research group at Chalmers. They came with some good suggestions
 and we are moving forward with the project. Maximilian is focusing the rest of the week with getting the evaluation methods running smoothly and Oscar is investigating smoothing tools.
+
+## Todo
+- [x] Generate possdicts for the krasimir dictionary
+- [x] Rewrite some evaluation code and make a script for running
+- [x] Investigate methods for using hypernym information
 
 ## Bug 
 Our reranker fails on the sentence "football is hard to play" since it can't find the head in the expression:
