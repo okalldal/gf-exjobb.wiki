@@ -23,6 +23,7 @@
 - Resnik similarity, a measure to determine semantic similarity between synsets by information content of least common subsumer. [PDF](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.41.6956&rep=rep1&type=pdf)
 
 # Misc
+- Embeddings on UD parsed data [PDF](http://www.aclweb.org/anthology/P14-2050)
 - Trainomatic    
 Uses BableNet to generate a training/evaluation set for word sense disambiguation  
 [Website](http://trainomatic.org) [PDF](http://trainomatic.org/data/EMNLP_2017_PasiniNavigli.pdf)
