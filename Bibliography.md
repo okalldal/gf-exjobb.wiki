@@ -9,6 +9,7 @@
 
 # N-grams
 - Kneser-Ney: State of the art smoothing [wikipedia](https://en.wikipedia.org/wiki/Kneser%E2%80%93Ney_smoothing)
+- Stupid Backoff: Much easier to compute than Kneser-Ney: [pdf](http://www.aclweb.org/anthology/D07-1090.pdf)
 - Jurafsky and Martin: about N-grams, has a good overview and a section about Kneser-Ney [PDF](https://web.stanford.edu/~jurafsky/slp3/4.pdf)
 - Methods for smoothing [Website](https://beyondexpectations.quora.com/An-Intuitive-Explanation-of-Good-Turing-Smoothing)
 - Good-Turing Estimate [PFD](https://www.cs.cornell.edu/courses/cs6740/2010sp/guides/lec11.pdf)
