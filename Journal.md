@@ -4,7 +4,7 @@
 - [ ] Run evaluation on the following setups.
 -- {Unigram, Bigram, Bigram with deprel, Interpolation model, Interpolation model with deprel}x{All languages, Only english, No english}x{GF dictionary, Wordnet dictionary, Krasimirs dictionary, Clustered dictionary}
 - [ ] Marginalize lemmas to create zero order model consisting only of POS and deprel
-- [ ] Send shared task WSD data in one sentence per line format to Prasanth
+- [x] Send shared task WSD data in one sentence per line format to Prasanth
 - [ ] Write on report
 
 # Week 14
