@@ -7,7 +7,7 @@
 - [x] Send shared task WSD data in one sentence per line format to Prasanth
 - [ ] Write on report
 - [ ] Add coordination ambiguity examples to qualitative testing
-- [ ] Explore the problem of cases where "the middle dissapears"
+- [ ] Explore the problem of cases where "the middle disappears"
 
 # Week 14
 
