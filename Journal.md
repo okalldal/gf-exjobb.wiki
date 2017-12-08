@@ -6,6 +6,7 @@
 - [ ] Marginalize lemmas to create zero order model consisting only of POS and deprel
 - [x] Send shared task WSD data in one sentence per line format to Prasanth
 - [ ] Write on report
+- [ ] Add coordination ambiguity examples to qualitative testing
 
 # Week 14
 
